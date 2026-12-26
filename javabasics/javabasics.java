@@ -218,6 +218,10 @@ public class javabasics{
             System.out.println(rev);
         }
 
+
+
+        
+
         // simple pattern: 4 rows of stars
         {
             for (int i = 1; i <= 4; i++) {
@@ -247,7 +251,7 @@ public class javabasics{
             int n = sc.nextInt();
             boolean isPrime = true;
             if (n == 2) {
-                System.out.println("n is prime");
+                System.out.println( n +"is prime");
             } else {
                 for (int i = 2; i <= n - 1; i++) {
                     if (n % i == 0) {
