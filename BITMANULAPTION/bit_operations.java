@@ -11,7 +11,12 @@ public class bit_operations {
         }
         
     }
+    public static int set_ith(int n,int i){
+        int bitmask=1<<i;
+        return n|bitmask;
+    }
     public static void main(String[] args) {
         System.out.println(get_ith(10, 2));
+        System.out.println(set_ith(8, 2));
     }
 }
